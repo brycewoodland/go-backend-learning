@@ -3,7 +3,7 @@
 http.HandleFunc("/hello", hello)   // Map route to handler
 http.ListenAndServe(":8080", nil) // Start server at 8080
 ```
-- ```ListenAndServe`` starts the server
+- ```ListenAndServe``` starts the server
 - ```HandleFunc``` maps the URL paths to handler functions
 
 # Handler Functions
@@ -39,8 +39,8 @@ func hello(w http.ResponseWriter, r *http.Request) {
 | JSON responses      | Standard way to send structured data: {"message": "Hello Bryce"}                                      |
 
 # Advantages of Go for REST APIs
-- Explicit and simple — everything is visible, no hidden magic.
-- Statically typed — catches type errors at compile time.
-- Single binary — easy deployment.
-- Fast and concurrent — handles multiple requests efficiently.
-- Clean project structure — MVC is easy to implement with packages.
+- **Explicit and simple** — everything is visible, no hidden magic.
+- **Statically typed** — catches type errors at compile time.
+- **Single binary** — easy deployment.
+- **Fast and concurrent** — handles multiple requests efficiently.
+- **Clean project structure** — MVC is easy to implement with packages.
